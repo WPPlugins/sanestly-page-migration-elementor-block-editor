@@ -1,0 +1,16 @@
+/**
+ * Base stylesheet for content migrated by Sanestly Migrate.
+ *
+ * The 'sanestly-migrated' handle is registered by Sanestly\Frontend and
+ * carries per-post generated rules (responsive overrides, hide-on-device)
+ * via wp_add_inline_style() from the target post's _sanestly_css meta.
+ * Keeping a real file behind the handle is deliberate: wp_add_inline_style
+ * requires a registered, enqueued stylesheet to attach to.
+ */
+
+.sanestly-form input,
+.sanestly-form textarea,
+.sanestly-login input {
+	box-sizing: border-box;
+	max-width: 100%;
+}

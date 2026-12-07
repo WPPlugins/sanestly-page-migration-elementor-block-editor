@@ -1,0 +1,24 @@
+/* Sanestly Migrate admin - compact professional tooling UI. */
+.sanestly { max-width: 1200px; }
+.sanestly-title { font-size: 20px; font-weight: 600; margin: 12px 0 4px; }
+.sanestly-nav { margin: 0 0 20px; border-bottom: 1px solid #c3c4c7; padding-bottom: 0; }
+.sanestly-nav-link { display: inline-block; padding: 8px 14px; text-decoration: none; color: #50575e; border-bottom: 2px solid transparent; font-size: 13px; font-weight: 500; }
+.sanestly-nav-link.is-active { color: #1d2327; border-bottom-color: #2271b1; }
+.sanestly-nav-link:hover { color: #2271b1; }
+.sn-cards { display: flex; gap: 12px; flex-wrap: wrap; margin: 16px 0 20px; }
+.sn-card { background: #fff; border: 1px solid #dcdcde; border-radius: 4px; padding: 14px 18px; min-width: 150px; }
+.sn-card-label { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: #646970; }
+.sn-card-val { font-size: 24px; font-weight: 600; margin: 4px 0 2px; }
+.sn-card-val.sn-warn { color: #b32d2e; }
+.sn-card-sub { font-size: 12px; color: #646970; }
+.sn-table { margin-top: 8px; }
+.sn-table th { font-size: 12px; }
+.sn-actions a { margin-right: 8px; }
+.sn-cutover { color: #2271b1; font-weight: 600; }
+.sn-badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; line-height: 1.6; }
+.sn-ok { background: #d1e7dd; color: #0f5132; }
+.sn-info { background: #cff4fc; color: #055160; }
+.sn-warn { background: #fff3cd; color: #664d03; }
+.sn-bad { background: #f8d7da; color: #842029; }
+.sn-muted { background: #e9ecef; color: #495057; }
+.sn-report { background: #fff; border: 1px solid #dcdcde; padding: 20px; font-size: 13px; line-height: 1.8; max-width: 560px; }
