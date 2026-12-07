@@ -1,20 +1,27 @@
 === Sanestly Page Migration for Elementor to Block Editor ===
 Contributors: sanestly
-Tags: elementor, block-editor, migration, page-builder, converter
+Tags: elementor, gutenberg, migration, block-editor, converter
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Convert Elementor pages to native Gutenberg blocks - scan, migrate, and prove your site no longer needs Elementor.
+Scan Elementor pages in WordPress, convert them to clean native Gutenberg blocks, review what cannot migrate, and verify when Elementor can be removed safely.
 
 == Description ==
 
 Sanestly Migrate is an Elementor to Gutenberg migration plugin for WordPress. It does not just convert widgets - it scans your whole site, tells you exactly what will and will not migrate, converts pages to clean native Gutenberg blocks, and proves whether Elementor can actually be removed.
 
 Built for agencies and site owners who want to leave Elementor behind without rebuilding every page by hand: no shortcode soup, no silent content loss, no guessing whether it is safe to deactivate the page builder.
+
+= More from Sanestly =
+
+[Product page, documentation and roadmap](https://sanestly.com/products/elementor-to-gutenberg-migration?utm_source=wporg&utm_medium=readme&utm_campaign=elementor-to-gutenberg-migration)
+[Help center](https://sanestly.com/products/elementor-to-gutenberg-migration/help?utm_source=wporg&utm_medium=readme&utm_campaign=elementor-to-gutenberg-migration)
+
+See all plugins on the [Sanestly WordPress.org profile](https://profiles.wordpress.org/sanestly/).
 
 = How it works =
 
@@ -116,6 +123,9 @@ This version targets Elementor Free. Pages containing Elementor Pro widgets are 
 5. Compatibility - widget support grouped by origin (Core, Pro, third-party)
 
 == Changelog ==
+
+= 1.0.2 =
+* Metadata release: added the Plugin URI header, links to the sanestly.com product page and help center, and a keyword-complete short description. No functional changes.
 
 = 1.0.1 =
 * Safety fixes: migration target is now linked by metadata, not slug - a foreign page named `*-g` can never be overwritten.

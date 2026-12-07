@@ -1,8 +1,9 @@
 <?php
 /**
  * Plugin Name: Sanestly Page Migration for Elementor to Block Editor
+ * Plugin URI: https://sanestly.com/products/elementor-to-gutenberg-migration
  * Description: Convert Elementor pages to native Gutenberg blocks and verify when Elementor can safely be removed.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Requires at least: 6.4
  * Requires PHP: 7.4
  * Author: Sanestly
@@ -16,7 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SANESTLY_VERSION', '1.0.1' );
+define( 'SANESTLY_VERSION', '1.0.2' );
 define( 'SANESTLY_DIR', __DIR__ );
 
 spl_autoload_register(
